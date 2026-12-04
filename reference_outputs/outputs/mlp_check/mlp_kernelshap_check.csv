@@ -1,2 +1,5 @@
 setting,ESI,rho_S2_to_S7
+"A  thesis setting      (nsamples=100,  200 patients, seed 42)",0.6587,"[0.738, 0.643, 0.881, 0.619, 0.667, 0.405]"
+"B  accurate SHAP       (nsamples=auto, 200 patients, seed 42)",0.6548,"[0.738, 0.643, 0.881, 0.595, 0.667, 0.405]"
+"D  setting A, other draw (nsamples=100,  200 patients, seed 43)",0.7381,"[0.905, 0.69, 0.952, 0.524, 0.762, 0.595]"
 "E  10 draws (exact SHAP, 500 patients)",0.7012,"SD 0.035, range 0.643-0.754"
